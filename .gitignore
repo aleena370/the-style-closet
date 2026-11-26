@@ -1,0 +1,18 @@
+# Sensitive config & WordPress core
+wp-config.php
+wp-admin/
+wp-includes/
+
+# Media, caches, plugins, and backups
+wp-content/plugins/
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/ai1wm-backups/
+wp-content/backups/
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+*.zip
